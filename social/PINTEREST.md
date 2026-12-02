@@ -150,3 +150,13 @@ Each link: `https://couplebettergifts.com/<page>?utm_source=pinterest&utm_medium
 - Title: No time to ship it? Still covered.
 - Description: Out of shipping time? Pick how the gift gets there first: a local shop, same-day pickup, or a digital gift. Print a digital gift and put it in a card. Last minute Christmas gifts.
 
+
+## Paid campaign (started December 2, 2026)
+
+- Ad account: Couple Better Gifts (ID 549771063332), United States, USD. Payment: owner's card on file (added by the owner).
+- Campaign: "Gift quiz - December test", Consideration objective, optimized for outbound clicks, Pinterest Performance+ targeting.
+- Budget: $1.50 per day (owner's figure), running continuously until paused. Pinterest suggested $10/day; not applied.
+- Audience: United States, all ages and languages, with keyword suggestions: gift ideas; gift ideas for him, her, boyfriend, girlfriend, christmas.
+- Ads: three ad-only Pins (not shown on the profile) from `social/images/ad-quiz-*.png`, each linking to https://couplebettergifts.com/. Pinterest appends utm_source=Pinterest&utm_medium=PaidSocial&utm_campaign={campaignid}&utm_content={adgroupid}, so visits show in GA4 as Pinterest / PaidSocial.
+- Pinterest's launch estimate: 40 to 79 clicks per week at $0.13 to $0.26 per click (not guaranteed).
+- Judge it after about two weeks: clicks and cost in Ads Manager, then GA4 quiz_start per Pinterest / PaidSocial session and any retailer_click.
