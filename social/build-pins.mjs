@@ -100,8 +100,14 @@ li b{font-weight:600;font-size:${pin.rows.length > 3 ? 42 : 48}px;line-height:1.
 export const adPins = [
   {id: 'ad-quiz-partner', photo: 'guide-partner.jpg', title: 'Stuck on a gift for them?'},
   {id: 'ad-quiz-holiday', photo: 'guide-holiday.jpg', title: 'Holiday list not done yet?'},
-  {id: 'ad-quiz-gamer', photo: 'guide-gaming.jpg', title: 'No idea what to get a gamer?'}
+  {id: 'ad-quiz-gamer', photo: 'guide-gaming.jpg', title: 'No idea what to get a gamer?'},
+  // December 8 set: the holiday ad drew the most impressions, so these keep its "list not done" angle.
+  {id: 'ad-holiday-names-left', photo: 'photos/giftboxes.jpg', title: 'Still a few names left on your list?'},
+  {id: 'ad-holiday-stockings', photo: 'photos/stocking.jpg', title: 'Stockings still empty?'},
+  {id: 'ad-holiday-partner', photo: 'photos/cozy.jpg', title: 'Still deciding on a gift for them?'},
+  {id: 'ad-holiday-exchange', photo: 'guide-under25.jpg', title: 'Gift exchange with a $25 limit?'}
 ];
+const adPhoto = p => p.startsWith('photos/') ? encodeURI('file:///' + path.join(here, p).replace(/\\/g, '/')) : file('assets/' + p);
 export const adLink = ad => `https://couplebettergifts.com/?utm_source=pinterest&utm_medium=paid_social&utm_campaign=gift_quiz_pinterest&utm_content=${ad.id}`;
 
 const adHtml = ad => `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -110,7 +116,7 @@ const adHtml = ad => `<!doctype html><html><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0}
 html,body{width:1000px;height:1500px;overflow:hidden;background:#182a3d}
 .ad{width:1000px;height:1500px;display:flex;flex-direction:column;font-family:"Newsreader",Georgia,serif;color:#fff}
-.photo{height:640px;background:url(${file('assets/' + ad.photo)}) center/cover;position:relative}
+.photo{height:640px;background:url(${adPhoto(ad.photo)}) center/cover;position:relative}
 .brand{position:absolute;left:0;top:0;background:#fff;color:#182a3d;padding:18px 26px 16px;font-weight:800;font-size:34px;letter-spacing:-.03em}
 .body{flex:1;padding:52px 64px 56px;display:flex;flex-direction:column}
 h1{font-weight:700;font-size:84px;line-height:1;letter-spacing:-.03em}
