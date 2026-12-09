@@ -191,16 +191,16 @@ export const decPins = [
   {id: 'd-baker', date: '12/07/2026', board: 'Gift Ideas', link: QUIZ, layout: 'recipe', photo: 'baking.jpg', focus: 'center 30%',
     kicker: 'Gift recipe', title: 'For someone who loves to bake',
     items: ['1 silicone spatula set', '1 cookie cutter collection', '1 recipe notebook', '1 digital kitchen scale, optional'],
-    method: ['Check the spatulas’ heat rating.', 'Pick cutter shapes they would use.', 'Check the scale’s units and capacity.'],
+    method: ['Check the spatulasÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ heat rating.', 'Pick cutter shapes they would use.', 'Check the scaleÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s units and capacity.'],
     desc: 'Spatulas, cookie cutters, a recipe notebook for family recipes, or a kitchen scale. Check heat ratings on spatulas and units on a scale. Gifts for bakers, baking gift ideas.'},
   {id: 'd-order-by', date: '12/09/2026', board: 'Holiday Gift Ideas', link: guide('holiday-gift-planning.html'), layout: 'calendar',
     kicker: 'Holiday planning', title: 'When to order each gift',
     marks: {11: ['a'], 15: ['b'], 18: ['c']},
     key: [['a', 'DEC 11', 'Partner, and anything custom'], ['b', 'DEC 15', 'Parents and siblings'], ['c', 'DEC 18', 'Coworkers and exchanges']],
-    desc: 'Order your partner’s gift and anything personalized two weeks before Christmas, family gifts ten days before, and gift exchange gifts a week before. Check each store’s shipping cutoff. Christmas shopping timeline.'},
+    desc: 'Order your partnerÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s gift and anything personalized two weeks before Christmas, family gifts ten days before, and gift exchange gifts a week before. Check each storeÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢s shipping cutoff. Christmas shopping timeline.'},
   {id: 'd-music', date: '12/11/2026', board: 'Gift Ideas', link: QUIZ, layout: 'sleeve', photo: 'music.jpg',
     title: 'Gifts for a music lover',
-    sides: [['SIDE A · UP TO $25', [['Guitar pick variety pack', 'Confirm they play with a pick'], ['Record display stand', 'Check it holds sleeves safely']]], ['SIDE B · UP TO $100', [['Clip-on tuner', 'Check it supports their instrument'], ['Bluetooth speaker', 'Check battery life']]]],
+    sides: [['SIDE A Ãƒâ€šÃ‚Â· UP TO $25', [['Guitar pick variety pack', 'Confirm they play with a pick'], ['Record display stand', 'Check it holds sleeves safely']]], ['SIDE B Ãƒâ€šÃ‚Â· UP TO $100', [['Clip-on tuner', 'Check it supports their instrument'], ['Bluetooth speaker', 'Check battery life']]]],
     desc: 'Guitar picks, a stand that shows off a favorite album, a clip-on tuner, or a portable speaker. Confirm the tuner supports their instrument. Gifts for musicians, vinyl lover gifts.'},
   {id: 'd-artist', date: '12/13/2026', board: 'Gift Ideas', link: QUIZ, layout: 'cover', photo: 'art.jpg', focus: 'center',
     kicker: 'For an artist', title: 'For the one who paints on weekends',
@@ -213,13 +213,55 @@ export const decPins = [
   {id: 'd-last-minute', date: '12/17/2026', board: 'Holiday Gift Ideas', link: guide('last-minute-gifts.html'), layout: 'poster', color: ink,
     kicker: 'Last minute', title: 'No time to ship it? <em>Still covered.</em>',
     items: [['A local bookshop or bakery', 'Call ahead to check stock'], ['Same-day pickup', 'Order online, pick up nearby'], ['Tickets, a class, an e-book', 'Print it and put it in a card'], ['A plan you make together', 'Put a real date on it']],
-    desc: 'Out of shipping time? Pick how the gift gets there first: a local shop, same-day pickup, or a digital gift. Print a digital gift and put it in a card. Last minute Christmas gifts.'}
+    desc: 'Out of shipping time? Pick how the gift gets there first: a local shop, same-day pickup, or a digital gift. Print a digital gift and put it in a card. Last minute Christmas gifts.'},
+
+  // Holiday push, added December 9: the holiday ad drew the most impressions and the $25 ads
+  // did well, so the rest of December leans on Christmas gifts under $25. Owner feedback: visitors
+  // were clicking as if this were a shop, so every holiday pin carries a quiz band and opens the quiz.
+  {id: 'h-gifts-for-her', quiz: true, date: '12/10/2026', board: 'Holiday Gift Ideas', layout: 'poster', color: red,
+    kicker: 'Christmas', title: 'Christmas gifts for her <em>under $25.</em>',
+    items: [['Rechargeable reading light', 'Check brightness and how it attaches'], ['A ceramic mug she will reach for', 'Pick a handle and size she likes'], ['Soft lounge socks', 'Confirm her size'], ['Brush pen lettering set', 'For cards and notes']],
+    desc: 'Christmas gifts for her under $25: a reading light, a mug, soft lounge socks, or a brush pen set. Not sure what she would like? Answer 5 quick questions in the gift quiz and get a short list. For a wife, girlfriend, mom, or sister.'},
+  {id: 'h-reader', quiz: true, date: '12/12/2026', board: 'Gifts for Book Lovers', layout: 'split', photo: 'assets/guide-reading.jpg', focus: 'center',
+    kicker: 'Under $25', title: 'Christmas gifts for a reader under $25',
+    items: [['Rechargeable reading light', 'Check brightness and how it attaches'], ['Reading journal', 'Guided prompts or blank pages'], ['Fantasy bookmark set', 'Pick a series they love']],
+    desc: 'Christmas gifts under $25 for a book lover: a reading light, a reading journal, or a bookmark set. Take the 5-question gift quiz for a short list that fits them.'},
+  {id: 'h-partner', quiz: true, date: '12/14/2026', board: 'Gifts for Your Partner', layout: 'tip', photo: 'assets/guide-partner.jpg', focus: 'center 30%',
+    kicker: 'Christmas', lead: 'Still shopping for your partner?', title: 'Start with what they use every day.',
+    note: 'A worn wallet, a dim reading lamp, a short phone charger. Upgrade one of those.',
+    desc: 'Still need a Christmas gift for your partner? Upgrade something they use every day, or answer 5 quick questions in the gift quiz and get a short list. Gifts for boyfriend, girlfriend, husband, or wife.'},
+  {id: 'h-dnd', quiz: true, date: '12/16/2026', board: 'D&D Gifts', layout: 'cover', photo: 'assets/guide-tabletop.jpg', focus: 'center',
+    kicker: 'Under $25', title: 'D&amp;D Christmas gifts under $25',
+    picks: 'A polyhedral dice set. A drawstring dice bag. A character journal for their next campaign.',
+    desc: 'D&D gifts under $25: a polyhedral dice set, a drawstring dice bag, or a character journal. Take the 5-question gift quiz for a short list. Dungeons and Dragons Christmas gifts.'},
+  {id: 'h-stocking', quiz: true, date: '12/18/2026', board: 'Gifts Under $25', layout: 'polaroid', photo: 'stocking.jpg', focus: 'center 20%', color: green,
+    title: 'Stocking stuffers under $25.',
+    items: [['For a gamer', 'Controller thumb grips'], ['For a cook', 'Silicone spatula set'], ['For a reader', 'Fantasy bookmark set'], ['For anyone', 'Soft lounge socks']],
+    desc: 'Stocking stuffers under $25: thumb grips for a gamer, a spatula set for a cook, a bookmark set for a reader, or soft lounge socks. Answer 5 quick questions in the gift quiz for more ideas that fit them.'},
+  {id: 'h-gifts-for-him', quiz: true, date: '12/20/2026', board: 'Holiday Gift Ideas', layout: 'inset', photo: 'giftboxes.jpg', focus: 'center',
+    title: 'Christmas gifts for him under $25.',
+    items: [['Gamer', 'Gaming desk mat'], ['Outdoors', 'Camping utensil set'], ['Fishing', 'Lure organizer'], ['Desk setup', 'Keyboard cleaning kit']],
+    desc: 'Christmas gifts for him under $25: a gaming desk mat, a camping utensil set, a lure organizer, or a keyboard cleaning kit. Take the 5-question gift quiz for a short list. For a boyfriend, husband, dad, or brother.'},
+  {id: 'h-three-days', quiz: true, date: '12/22/2026', board: 'Holiday Gift Ideas', layout: 'poster', color: ink,
+    kicker: 'Christmas is close', title: 'Three days left? <em>Here is what still works.</em>',
+    items: [['A local bookshop or bakery', 'Call ahead to check stock'], ['Same-day pickup', 'Order online, pick up nearby'], ['Tickets, a class, an e-book', 'Print it and put it in a card'], ['A plan you make together', 'Put a real date on it']],
+    desc: 'Christmas is days away and shipping is too slow. Pick a local shop, same-day pickup, or a digital gift you print and put in a card. Still stuck on what to get? The gift quiz takes 5 quick questions.'}
 ];
 
-export const decLink = pin => `https://${site}/${pin.link}?utm_source=pinterest&utm_medium=organic_social&utm_campaign=gift_quiz&utm_content=${pin.id}`;
+// Quiz pins open the quiz itself (#quiz), not a guide, so the landing page matches the band.
+export const decLink = pin => `https://${site}/${pin.quiz ? '' : pin.link}?utm_source=pinterest&utm_medium=organic_social&utm_campaign=gift_quiz&utm_content=${pin.id}${pin.quiz ? '#quiz' : ''}`;
+
+// Band along the bottom of quiz pins: says plainly that the site is a quiz, not a shop.
+const quizBand = [`
+  .art{position:relative;height:1370px;overflow:hidden}
+  .band{position:absolute;left:0;right:0;bottom:0;height:130px;background:${blue};color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+  .band b{font-size:50px;letter-spacing:-.01em;line-height:1}  .art .url{display:none}
+  .band span{font-family:"Plex Mono";font-weight:500;font-size:22px;letter-spacing:.1em;color:#dce5ff;text-transform:uppercase}`,
+  body => `<div class="art">${body}</div><div class="band"><b>Take the 5-question gift quiz</b><span>${site}</span></div>`];
 
 const page = pin => {
-  const [css, body] = layouts[pin.layout](pin);
+  let [css, body] = layouts[pin.layout](pin);
+  if (pin.quiz) [css, body] = [css + quizBand[0], quizBand[1](body)];
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:"Newsreader";src:url(${asset('fonts/newsreader.woff2')}) format("woff2");font-weight:200 800;font-style:normal}
 @font-face{font-family:"Newsreader";src:url(${url(path.join(here, 'fonts', 'newsreader-italic.woff2'))}) format("woff2");font-weight:200 800;font-style:italic}

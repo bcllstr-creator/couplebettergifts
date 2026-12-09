@@ -132,8 +132,45 @@ h1{font-weight:700;font-size:84px;line-height:1;letter-spacing:-.03em}
 <div class="cta"><span>Take the gift quiz</span><em>couplebettergifts.com</em></div></div>
 </div></body></html>`;
 
+// December 9 set: visitors were tapping ads as if the site were a shop and leaving at once.
+// These show the quiz's real first screen (budget question, "Under $25" picked) so the ad
+// reads as a quiz before anyone taps. Owner asked for "under", led by $25.
+export const screenAds = [
+  {id: 'ad-quiz-christmas-under25', photo: 'photos/giftboxes.jpg', title: 'Christmas gifts under $25?'},
+  {id: 'ad-quiz-exchange-under25', photo: 'photos/cozy.jpg', title: 'Gift exchange under $25?'},
+  {id: 'ad-quiz-stocking-under25', photo: 'photos/stocking.jpg', title: 'Stocking stuffers under $25?'}
+];
+export const screenAdLink = ad => `${adLink(ad)}#quiz`;
+
+const screenAdHtml = ad => `<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Newsreader";src:url(${file('fonts/newsreader.woff2')}) format("woff2");font-weight:200 800}
+@font-face{font-family:"Plex Mono";src:url(${file('fonts/plexmono-500.woff2')}) format("woff2");font-weight:500}
+*{box-sizing:border-box;margin:0}
+html,body{width:1000px;height:1500px;overflow:hidden;background:#182a3d}
+.ad{width:1000px;height:1500px;display:flex;flex-direction:column;font-family:"Newsreader",Georgia,serif;color:#fff}
+.photo{height:540px;background:url(${adPhoto(ad.photo)}) center/cover;position:relative}
+.brand{position:absolute;left:0;top:0;background:#fff;color:#182a3d;padding:18px 26px 16px;font-weight:800;font-size:34px;letter-spacing:-.03em}
+.body{flex:1;padding:46px 64px 56px;display:flex;flex-direction:column}
+h1{font-weight:700;font-size:92px;line-height:1;letter-spacing:-.035em}
+.card{margin-top:40px;background:#fff;color:#182a3d;padding:40px 44px 44px}
+.step{font-family:"Plex Mono",monospace;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:#234ee8}
+h2{font-weight:700;font-size:62px;letter-spacing:-.03em;margin:14px 0 28px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.opt{border:2px solid #c9d0d8;padding:24px 26px;font-weight:700;font-size:40px;letter-spacing:-.02em}
+.opt.on{background:#234ee8;border-color:#234ee8;color:#fff}
+.cta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;background:#234ee8;padding:30px 36px;font-family:"Plex Mono",monospace;font-size:30px;letter-spacing:.08em;text-transform:uppercase}
+.cta em{font-style:normal;color:#dce5ff;font-size:24px}
+</style></head><body><div class="ad">
+<div class="photo"><div class="brand">Couple Better Gifts</div></div>
+<div class="body"><h1>${ad.title}</h1>
+<div class="card"><div class="step">Gift quiz &middot; question 1 of 5</div><h2>What&rsquo;s your budget?</h2>
+<div class="grid"><div class="opt on">Under $25</div><div class="opt">Under $50</div><div class="opt">Under $100</div><div class="opt">Under $200</div></div></div>
+<div class="cta"><span>Take the gift quiz</span><em>couplebettergifts.com</em></div></div>
+</div></body></html>`;
+
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   for (const pin of pins) writeFileSync(path.join(out, `${pin.id}.html`), html(pin));
   for (const ad of adPins) writeFileSync(path.join(out, `${ad.id}.html`), adHtml(ad));
+  for (const ad of screenAds) writeFileSync(path.join(out, `${ad.id}.html`), screenAdHtml(ad));
   console.log(`Wrote ${pins.length} pin pages and ${adPins.length} ad pins to ${out}`);
 }

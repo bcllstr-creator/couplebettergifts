@@ -1,4 +1,4 @@
-import {budgets,interests,styles,platforms,shortlist,purchase,merchantName} from './quiz-engine.js?v=21';
+import {budgets,interests,styles,platforms,shortlist,purchase,merchantName} from './quiz-engine.js?v=22';
 const root=document.querySelector('#quiz');
 const welcome=document.querySelector('#welcome-dialog');
 const initial=()=>({budget:'',interests:[],platform:'unknown',style:'any',customization:'either',recipient:'any'});

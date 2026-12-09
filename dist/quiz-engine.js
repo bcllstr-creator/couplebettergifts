@@ -1,6 +1,6 @@
 import {gifts,merchants,config,retailerLinks} from './catalog.js?v=21';
 
-export const budgets={1:'Up to $25',2:'Up to $50',3:'Up to $100',4:'Up to $200'};
+export const budgets={1:'Under $25',2:'Under $50',3:'Under $100',4:'Under $200'};
 export const interests={games:'Gaming',books:'Books & fantasy',tabletop:'D&D & roleplaying',boardgames:'Board games & puzzles',outdoors:'Hiking & camping',hunting:'Fishing & hunting',art:'Art & crafts',music:'Music',cooking:'Cooking & baking',drinks:'Coffee & tea',fitness:'Fitness',tech:'Useful tech',cozy:'Cozy & personal'};
 export const styles={practical:'Something useful',personal:'Something personal',fun:'Something to do',any:'Show me a mix'};
 export const platforms={pc:'Windows PC',playstation:'PlayStation',xbox:'Xbox',switch:'Nintendo Switch',mobile:'Android phone / tablet',other:'iPhone / iPad / another system',unknown:'I’m not sure'};
