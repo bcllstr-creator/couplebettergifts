@@ -160,3 +160,14 @@ Each link: `https://couplebettergifts.com/<page>?utm_source=pinterest&utm_medium
 - Ads: three ad-only Pins (not shown on the profile) from `social/images/ad-quiz-*.png`, each linking to https://couplebettergifts.com/. Pinterest appends utm_source=Pinterest&utm_medium=PaidSocial&utm_campaign={campaignid}&utm_content={adgroupid}, so visits show in GA4 as Pinterest / PaidSocial.
 - Pinterest's launch estimate: 40 to 79 clicks per week at $0.13 to $0.26 per click (not guaranteed).
 - Judge it after about two weeks: clicks and cost in Ads Manager, then GA4 quiz_start per Pinterest / PaidSocial session and any retailer_click.
+
+### Ad changes
+
+- December 2 to 8 results: 1,724 impressions, 12 clicks, $8.90. The holiday ad had the most impressions. GA4 showed 10 Pinterest / PaidSocial sessions with about 0s engagement and 1 quiz start site-wide. Tracking works (Pinterest's own reviewer visits recorded 1 to 4 seconds); real visitors were leaving almost at once.
+- December 8: quiz moved above the headline on phones; four holiday ads added, linking to /#quiz.
+- December 9 (owner): mostly holiday content; say "under", led by $25, not "up to"; make it plain the site is a gift quiz, because visitors seemed to expect a shop. Done:
+  - Gamer, partner, and the four December 8 ads paused.
+  - Three new ad-only Pins from `social/images/ad-quiz-*-under25.png` (Christmas gifts, gift exchange, stocking stuffers). Each shows the quiz's real first screen with "Under $25" picked. Link: https://couplebettergifts.com/#quiz.
+  - Running: "Holiday list not done?" plus the three new ads, still $1.50 per day.
+  - Quiz budget buttons on the site now read "Under $25 / $50 / $100 / $200".
+- Holiday organic pins (`social/images/h-*.png`, built by `build-pins-december.mjs`, scheduled 12:00 PM): Dec 10 gifts for her under $25, Dec 12 reader under $25, Dec 14 partner, Dec 16 D&D under $25, Dec 18 stocking stuffers under $25, Dec 20 gifts for him under $25, Dec 22 three days left. Each carries a "Take the 5-question gift quiz" band and links to /#quiz.
