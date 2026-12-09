@@ -168,7 +168,43 @@ h2{font-weight:700;font-size:62px;letter-spacing:-.03em;margin:14px 0 28px}
 <div class="cta"><span>Take the gift quiz</span><em>couplebettergifts.com</em></div></div>
 </div></body></html>`;
 
+// December 9, second pass (owner: "all those ads still look like shops"). No product photos at
+// all; the headline itself tells people to take a quiz, and the quiz screen sits under it.
+export const quizAds = [
+  {id: 'ad-takequiz-want', kicker: 'Christmas gift quiz', lead: 'Take a quick quiz.', title: 'Find the gift they want.'},
+  {id: 'ad-takequiz-under25', kicker: 'Christmas gift quiz', lead: 'Take a quiz.', title: 'Find a gift under $25.'},
+  {id: 'ad-takequiz-5q', kicker: 'Gift quiz', lead: 'Answer 5 questions.', title: 'Get gift ideas under $25.'}
+];
+
+const quizAdHtml = ad => `<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Newsreader";src:url(${file('fonts/newsreader.woff2')}) format("woff2");font-weight:200 800}
+@font-face{font-family:"Plex Mono";src:url(${file('fonts/plexmono-500.woff2')}) format("woff2");font-weight:500}
+*{box-sizing:border-box;margin:0}
+html,body{width:1000px;height:1500px;overflow:hidden;background:#182a3d}
+.ad{width:1000px;height:1500px;display:flex;flex-direction:column;padding:80px 72px 72px;font-family:"Newsreader",Georgia,serif;color:#fff}
+.kick{font-family:"Plex Mono",monospace;font-size:28px;letter-spacing:.14em;text-transform:uppercase;color:#bacbff}
+h1{font-weight:700;font-size:122px;line-height:.98;letter-spacing:-.04em;margin-top:30px}
+h1 span{display:block;color:#9fb6ff}
+.card{margin:auto 0;background:#fff;color:#182a3d;padding:40px 44px 46px}
+.bar{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:26px}
+.bar i{height:10px;background:#dde2e8}.bar i:first-child{background:#234ee8}
+.step{font-family:"Plex Mono",monospace;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:#234ee8}
+h2{font-weight:700;font-size:60px;letter-spacing:-.03em;margin:12px 0 28px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.opt{border:2px solid #c9d0d8;padding:22px 26px;font-weight:700;font-size:40px;letter-spacing:-.02em}
+.opt.on{background:#234ee8;border-color:#234ee8;color:#fff}
+.cta{display:flex;justify-content:space-between;align-items:center;background:#234ee8;padding:32px 36px;font-family:"Plex Mono",monospace;font-size:32px;letter-spacing:.08em;text-transform:uppercase}
+.cta em{font-style:normal;color:#dce5ff;font-size:24px}
+</style></head><body><div class="ad">
+<div class="kick">${ad.kicker}</div>
+<h1>${ad.lead}<span>${ad.title}</span></h1>
+<div class="card"><div class="bar"><i></i><i></i><i></i><i></i><i></i></div><div class="step">Question 1 of 5</div><h2>What&rsquo;s your budget?</h2>
+<div class="grid"><div class="opt on">Under $25</div><div class="opt">Under $50</div><div class="opt">Under $100</div><div class="opt">Under $200</div></div></div>
+<div class="cta"><span>Start the quiz</span><em>couplebettergifts.com</em></div>
+</div></body></html>`;
+
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  for (const ad of quizAds) writeFileSync(path.join(out, `${ad.id}.html`), quizAdHtml(ad));
   for (const pin of pins) writeFileSync(path.join(out, `${pin.id}.html`), html(pin));
   for (const ad of adPins) writeFileSync(path.join(out, `${ad.id}.html`), adHtml(ad));
   for (const ad of screenAds) writeFileSync(path.join(out, `${ad.id}.html`), screenAdHtml(ad));
